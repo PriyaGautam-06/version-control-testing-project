@@ -15,3 +15,6 @@ This project demonstrates version control, software testing, and deployment conc
 1. Clone the repository.
 2. Install dependencies.
 3. Run the project locally.
+## Testing
+
+This project is tested to verify that the application functions correctly and that changes can be tracked using Git and GitHub.
